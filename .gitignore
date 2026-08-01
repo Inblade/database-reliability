@@ -1,0 +1,60 @@
+# Local environment and secrets
+.env
+.env.*
+*.local
+secrets/
+*.pem
+*.key
+*.crt
+*.p12
+.pgpass
+.my.cnf
+
+# Database artifacts and dumps
+*.dump
+*.sql.gz
+*.sql.zst
+*.xb
+*.xbstream
+*.bak
+backups/
+restore-scratch/
+pgdata/
+mysql-data/
+
+# Logs and profiling output
+*.log
+logs/
+*.pstat
+*.prof
+
+# Tooling caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+.mypy_cache/
+.ruff_cache/
+
+# Terraform / infrastructure state
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!example.tfvars
+crash.log
+
+# Kubernetes and Helm rendering output
+kubeconfig
+*.kubeconfig
+charts/*.tgz
+rendered/
+
+# Editor and OS noise
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
